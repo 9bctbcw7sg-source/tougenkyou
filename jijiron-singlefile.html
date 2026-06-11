@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7efe0" />
+  <title>ジジーロン墨流し桃源郷</title>
+  <style>
+:root{
+  --paper:#fbf6ea; --ink:#1d1d1f; --muted:#756d62; --line:rgba(54,45,34,.16);
+  --green:#4c9a75; --blue:#2579ac; --pink:#e77b9c; --gold:#dcae45;
+}
+*{box-sizing:border-box} html,body{height:100%;margin:0;overscroll-behavior:none}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",system-ui,sans-serif;background:linear-gradient(135deg,#f6ead8,#edf6f1 55%,#efe8d8);color:var(--ink)}
+button,input{font:inherit} button{border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.app{min-height:100%;padding:18px;display:flex;flex-direction:column;gap:14px}
+.hero{position:relative;min-height:230px;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:radial-gradient(circle at 68% 45%,rgba(74,184,174,.24),transparent 30%),radial-gradient(circle at 42% 20%,rgba(85,144,189,.22),transparent 25%),linear-gradient(110deg,rgba(255,255,255,.86),rgba(255,255,255,.45)),url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20520%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22body%22%20cx%3D%2240%25%22%20cy%3D%2230%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a9efe3%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.55%22%20stop-color%3D%22%2363c9bc%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232f918b%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22cream%22%20cx%3D%2242%25%22%20cy%3D%2235%25%22%20r%3D%2275%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fffbe6%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.8%22%20stop-color%3D%22%23f3e8bf%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dfcc9e%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3Cfilter%20id%3D%22soft%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%0A%20%20%20%20%20%20%3CfeGaussianBlur%20in%3D%22SourceAlpha%22%20stdDeviation%3D%227%22%20result%3D%22blur%22/%3E%0A%20%20%20%20%20%20%3CfeOffset%20dy%3D%2210%22%20result%3D%22off%22/%3E%0A%20%20%20%20%20%20%3CfeColorMatrix%20in%3D%22off%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.10%200%200%200%200%200.16%200%200%200%200%200.14%200%200%200%20.28%200%22/%3E%0A%20%20%20%20%20%20%3CfeMerge%3E%3CfeMergeNode/%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22/%3E%3C/feMerge%3E%0A%20%20%20%20%3C/filter%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cg%20filter%3D%22url%28%23soft%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M427%20321c68-10%20104%2029%2092%2074-12%2044-80%2061-137%2035-38-17-65-15-91-5-65%2024-150-2-166-63-18-68%2038-122%20124-117%2064%204%20101%2024%20178%2076z%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M301%20210c23-96%20119-138%20186-91%2062%2043%2045%20126-12%20158-37%2021-77%2010-104-20-24-27-44-39-70-47z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M415%20106c74-62%20108-81%20134-67%2034%2018%2028%2072-4%20105-28%2029-73%2049-86%20100-6%2022-2%2047%2010%2073%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2255%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M204%20256c-45-30-48-87-5-128%2035-34%2090-41%20126-12%2038%2030%2032%2091-9%20126-33%2029-76%2036-112%2014z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%20147c-45-56-78-72-99-56-24%2018-15%2064%2021%2092%2035%2027%2078%2024%2098-4%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2246%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22202%22%20cy%3D%22154%22%20rx%3D%2282%22%20ry%3D%2259%22%20fill%3D%22%238bded0%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22183%22%20cy%3D%22157%22%20rx%3D%2292%22%20ry%3D%2264%22%20fill%3D%22%23a7e9d9%22%20opacity%3D%22.72%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M125%20158c-25%206-50%208-75-5%2013%2043%2045%2061%2091%2052%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M260%20152c31%204%2057-4%2078-25-1%2043-19%2073-70%2081%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22174%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%288%20174%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22237%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%28-8%20237%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22176%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22134%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22214%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%20206c24%2017%2056%2017%2079%200%22%20fill%3D%22none%22%20stroke%3D%22%23427d74%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%20211c-15%2033-3%2064%2032%2069%2034%205%2060-16%2060-49%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22246%22%20r%3D%2222%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M122%2071c-32-39-70-53-101-42%2019%2052%2056%2087%20106%20105%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M286%2073c31-39%2068-54%20100-43-18%2053-55%2088-106%20106%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M116%20343c-55%2024-79%2061-72%20109%2038-4%2074-26%20112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M539%20337c55%2024%2078%2061%2071%20109-39-4-74-26-112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22238%22%20cy%3D%22364%22%20r%3D%2242%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22304%22%20cy%3D%22386%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22374%22%20cy%3D%22374%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22362%22%20r%3D%2234%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22368%22%20cy%3D%22265%22%20r%3D%2212%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22284%22%20r%3D%2211%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22437%22%20cy%3D%22304%22%20r%3D%229%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A') right 10% center/330px auto no-repeat;box-shadow:0 18px 50px rgba(68,55,38,.12)}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 80%,rgba(231,123,156,.18),transparent 30%),linear-gradient(90deg,rgba(255,255,255,.80),rgba(255,255,255,.16));pointer-events:none}
+.heroText{position:relative;z-index:1;padding:30px 34px;max-width:560px}.kicker{color:#3d9a83;font-weight:700;letter-spacing:.06em;margin:0 0 8px}.lead{font-weight:650;line-height:1.8;margin:8px 0 0;color:#473f36}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,7vw,82px);line-height:.98;margin:0;letter-spacing:.02em}h1 span{font-size:.72em}.stamp{position:absolute;right:36px;top:22px;z-index:2;border:2px solid rgba(120,37,24,.65);color:#842a20;background:rgba(255,255,255,.5);padding:8px 10px;border-radius:5px;font-family:serif;font-weight:800}
+.workspace{display:grid;grid-template-columns:220px 1fr 300px;gap:12px;min-height:600px}.panel{background:rgba(255,255,255,.72);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 12px 34px rgba(74,60,38,.10);display:flex;flex-direction:column;gap:14px}.panel section{border-bottom:1px solid rgba(70,56,36,.09);padding-bottom:12px}.panel section:last-child{border:0;padding-bottom:0}h2{font-size:14px;margin:0 0 9px;color:#50483e}.panel p{font-size:13px;line-height:1.7;color:#655d54;margin:0}
+.brushRow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.brush,.theme,.actions button,.pill,.save{border-radius:12px;background:#fff;border:1px solid var(--line);box-shadow:0 5px 14px rgba(0,0,0,.05)}.brush{height:46px;display:grid;place-items:center}.brush.active,.theme.active,.pill.active{outline:2px solid rgba(76,154,117,.55);background:#f3fff8}.drop{width:19px;height:25px;background:#121212;border-radius:55% 55% 55% 0;transform:rotate(-45deg)}.mist{width:24px;height:24px;border-radius:50%;background:radial-gradient(#aaa,#ddd 65%,transparent 70%)}.spark:before{content:"✹";font-size:23px}.petal{width:25px;height:17px;background:#ef8aa8;border-radius:50% 0 50% 0;transform:rotate(25deg)}
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.swatch{height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(0,0,0,.14)}.swatch.active{outline:3px solid rgba(34,34,34,.28)}.sliders label{display:block;font-size:12px;color:#5c544a;margin:10px 0}.sliders output{float:right;color:#4c9a75;font-weight:700}.sliders input{width:100%;accent-color:var(--green)}.themeGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.theme{padding:9px 6px;font-size:12px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.actions button{padding:11px;background:#2e302d;color:white}.actions button+button{background:#fff;color:#252525}
+.canvasShell{border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.60);overflow:hidden;box-shadow:0 18px 50px rgba(64,50,35,.13);display:flex;flex-direction:column}.canvasToolbar{display:flex;gap:8px;padding:10px;background:rgba(255,255,255,.72);border-bottom:1px solid var(--line);align-items:center}.pill{padding:9px 13px;color:#3e4a42;background:rgba(255,255,255,.88)}.save{margin-left:auto;background:#43a675;color:white;padding:10px 18px;font-weight:800}.stage{position:relative;flex:1;min-height:560px;background:#f9f2e3;touch-action:none;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}#fxCanvas{mix-blend-mode:multiply;opacity:.95}.dragon{position:absolute;left:50%;top:53%;width:min(280px,32vw);transform:translate(-50%,-50%);filter:drop-shadow(0 18px 20px rgba(40,55,45,.25));touch-action:none;user-select:none}.dragon img{width:100%;display:block}.dragon.happy{animation:bounce .55s cubic-bezier(.2,1.7,.5,1)}@keyframes bounce{50%{transform:translate(-50%,-56%) scale(1.07) rotate(-2deg)}}.verticalTitle{position:absolute;left:18px;top:20px;writing-mode:vertical-rl;font-family:serif;font-size:32px;letter-spacing:.18em;color:rgba(31,31,31,.55)}.hint{position:absolute;right:16px;bottom:14px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.58);color:#665c50;font-size:12px}.dragonMini{display:flex;gap:6px}.dragonMini img{width:48px}.rightPanel{gap:16px}footer{display:flex;gap:16px;justify-content:center;color:#6d6559;font-size:12px;padding:4px 0 0}
+@media(max-width:1000px){.workspace{grid-template-columns:190px 1fr}.rightPanel{display:none}.hero{background-size:260px auto}.dragon{width:min(230px,36vw)}}
+@media(max-width:760px){.app{padding:10px}.hero{min-height:180px;border-radius:20px;background-size:190px auto;background-position:right -20px center}.heroText{padding:22px 20px;max-width:76%}.lead{font-size:13px;line-height:1.55}.stamp{display:none}.workspace{display:flex;flex-direction:column}.leftPanel{order:2;display:grid;grid-template-columns:1fr 1fr;gap:10px}.leftPanel section{border:0;padding:0}.sliders{grid-column:1/3}.actions{grid-column:1/3}.canvasShell{order:1}.canvasToolbar{overflow:auto}.stage{min-height:62vh}.dragon{width:190px}.verticalTitle{font-size:23px}.palette{grid-template-columns:repeat(8,1fr)}}
+@media(max-width:420px){h1{font-size:37px}.heroText{max-width:82%;padding:18px 16px}.kicker{font-size:11px}.lead{display:none}.leftPanel{grid-template-columns:1fr}.sliders,.actions{grid-column:auto}.stage{min-height:58vh}.dragon{width:165px}.save{padding:9px 13px}.pill{white-space:nowrap}}
+
+.saveMsg{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);background:rgba(35,35,35,.82);color:#fff;padding:9px 13px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:.25s}.saveMsg.show{opacity:1}
+
+</style>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="hero">
+      <div class="heroText">
+        <p class="kicker">ゆるふわ老龍とつくる、水墨のせかい</p>
+        <h1>ジジーロン<br><span>墨流し桃源郷</span></h1>
+        <p class="lead">墨が、水になる。色が、いきる。<br>指でなぞるだけで、桃源郷がふわっと広がります。</p>
+      </div>
+      <div class="stamp">桃<br>源<br>郷</div>
+    </header>
+
+    <main class="workspace">
+      <aside class="panel leftPanel" aria-label="ブラシと色の設定">
+        <section>
+          <h2>ブラシ</h2>
+          <div class="brushRow" id="brushes">
+            <button class="brush active" data-brush="ink" title="墨"><span class="drop"></span></button>
+            <button class="brush" data-brush="mist" title="薄墨"><span class="mist"></span></button>
+            <button class="brush" data-brush="spark" title="星"><span class="spark"></span></button>
+            <button class="brush" data-brush="petal" title="花びら"><span class="petal"></span></button>
+          </div>
+        </section>
+
+        <section>
+          <h2>カラー</h2>
+          <div class="palette" id="palette"></div>
+        </section>
+
+        <section class="sliders">
+          <label>水の量 <output id="waterOut">62</output><input id="water" type="range" min="0" max="100" value="62"></label>
+          <label>にじみ <output id="bleedOut">74</output><input id="bleed" type="range" min="0" max="100" value="74"></label>
+          <label>墨の濃さ <output id="densityOut">72</output><input id="density" type="range" min="5" max="100" value="72"></label>
+          <label>紙の質感 <output id="paperOut">45</output><input id="paper" type="range" min="0" max="100" value="45"></label>
+        </section>
+
+        <section>
+          <h2>世界</h2>
+          <div class="themeGrid" id="themes">
+            <button class="theme active" data-theme="tougen">桃源郷</button>
+            <button class="theme" data-theme="mountain">山水</button>
+            <button class="theme" data-theme="night">夜空</button>
+            <button class="theme" data-theme="sea">海</button>
+            <button class="theme" data-theme="rainbow">虹色</button>
+          </div>
+        </section>
+
+        <section class="actions">
+          <button id="undoBtn">元にもどす</button>
+          <button id="clearBtn">水面を払う</button>
+        </section>
+      </aside>
+
+      <section class="canvasShell">
+        <div class="canvasToolbar">
+          <button id="autoBtn" class="pill active">自動演出</button>
+          <button id="washBtn" class="pill">洗い流す</button>
+          <button id="centerBtn" class="pill">老龍を中央へ</button>
+          <button id="saveBtn" class="save">PNG保存</button>
+        </div>
+        <div class="stage" id="stage">
+          <canvas id="paintCanvas"></canvas>
+          <canvas id="fxCanvas"></canvas>
+          <div id="dragon" class="dragon" role="img" aria-label="ゆるふわ老龍ジジーロン風マスコット">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20520%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22body%22%20cx%3D%2240%25%22%20cy%3D%2230%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a9efe3%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.55%22%20stop-color%3D%22%2363c9bc%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232f918b%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22cream%22%20cx%3D%2242%25%22%20cy%3D%2235%25%22%20r%3D%2275%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fffbe6%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.8%22%20stop-color%3D%22%23f3e8bf%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dfcc9e%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3Cfilter%20id%3D%22soft%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%0A%20%20%20%20%20%20%3CfeGaussianBlur%20in%3D%22SourceAlpha%22%20stdDeviation%3D%227%22%20result%3D%22blur%22/%3E%0A%20%20%20%20%20%20%3CfeOffset%20dy%3D%2210%22%20result%3D%22off%22/%3E%0A%20%20%20%20%20%20%3CfeColorMatrix%20in%3D%22off%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.10%200%200%200%200%200.16%200%200%200%200%200.14%200%200%200%20.28%200%22/%3E%0A%20%20%20%20%20%20%3CfeMerge%3E%3CfeMergeNode/%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22/%3E%3C/feMerge%3E%0A%20%20%20%20%3C/filter%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cg%20filter%3D%22url%28%23soft%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M427%20321c68-10%20104%2029%2092%2074-12%2044-80%2061-137%2035-38-17-65-15-91-5-65%2024-150-2-166-63-18-68%2038-122%20124-117%2064%204%20101%2024%20178%2076z%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M301%20210c23-96%20119-138%20186-91%2062%2043%2045%20126-12%20158-37%2021-77%2010-104-20-24-27-44-39-70-47z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M415%20106c74-62%20108-81%20134-67%2034%2018%2028%2072-4%20105-28%2029-73%2049-86%20100-6%2022-2%2047%2010%2073%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2255%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M204%20256c-45-30-48-87-5-128%2035-34%2090-41%20126-12%2038%2030%2032%2091-9%20126-33%2029-76%2036-112%2014z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%20147c-45-56-78-72-99-56-24%2018-15%2064%2021%2092%2035%2027%2078%2024%2098-4%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2246%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22202%22%20cy%3D%22154%22%20rx%3D%2282%22%20ry%3D%2259%22%20fill%3D%22%238bded0%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22183%22%20cy%3D%22157%22%20rx%3D%2292%22%20ry%3D%2264%22%20fill%3D%22%23a7e9d9%22%20opacity%3D%22.72%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M125%20158c-25%206-50%208-75-5%2013%2043%2045%2061%2091%2052%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M260%20152c31%204%2057-4%2078-25-1%2043-19%2073-70%2081%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22174%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%288%20174%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22237%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%28-8%20237%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22176%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22134%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22214%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%20206c24%2017%2056%2017%2079%200%22%20fill%3D%22none%22%20stroke%3D%22%23427d74%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%20211c-15%2033-3%2064%2032%2069%2034%205%2060-16%2060-49%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22246%22%20r%3D%2222%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M122%2071c-32-39-70-53-101-42%2019%2052%2056%2087%20106%20105%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M286%2073c31-39%2068-54%20100-43-18%2053-55%2088-106%20106%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M116%20343c-55%2024-79%2061-72%20109%2038-4%2074-26%20112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M539%20337c55%2024%2078%2061%2071%20109-39-4-74-26-112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22238%22%20cy%3D%22364%22%20r%3D%2242%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22304%22%20cy%3D%22386%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22374%22%20cy%3D%22374%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22362%22%20r%3D%2234%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22368%22%20cy%3D%22265%22%20r%3D%2212%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22284%22%20r%3D%2211%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22437%22%20cy%3D%22304%22%20r%3D%229%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A" alt="ゆるふわ老龍マスコット" draggable="false">
+          </div>
+          <div class="verticalTitle">水<br>墨<br>流<br>光</div>
+          <div class="hint">指やマウスで水面をなぞってね</div>
+          <div id="saveMsg" class="saveMsg"></div>
+        </div>
+      </section>
+
+      <aside class="panel rightPanel">
+        <section>
+          <h2>あそびかた</h2>
+          <p>色を選んで水面をドラッグ。墨や色が紙の上でにじみながら広がります。</p>
+        </section>
+        <section>
+          <h2>老龍</h2>
+          <p>真ん中の老龍はドラッグで移動できます。タップすると、ぽよんと喜びます。</p>
+          <div class="dragonMini">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20520%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22body%22%20cx%3D%2240%25%22%20cy%3D%2230%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a9efe3%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.55%22%20stop-color%3D%22%2363c9bc%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232f918b%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22cream%22%20cx%3D%2242%25%22%20cy%3D%2235%25%22%20r%3D%2275%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fffbe6%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.8%22%20stop-color%3D%22%23f3e8bf%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dfcc9e%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3Cfilter%20id%3D%22soft%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%0A%20%20%20%20%20%20%3CfeGaussianBlur%20in%3D%22SourceAlpha%22%20stdDeviation%3D%227%22%20result%3D%22blur%22/%3E%0A%20%20%20%20%20%20%3CfeOffset%20dy%3D%2210%22%20result%3D%22off%22/%3E%0A%20%20%20%20%20%20%3CfeColorMatrix%20in%3D%22off%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.10%200%200%200%200%200.16%200%200%200%200%200.14%200%200%200%20.28%200%22/%3E%0A%20%20%20%20%20%20%3CfeMerge%3E%3CfeMergeNode/%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22/%3E%3C/feMerge%3E%0A%20%20%20%20%3C/filter%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cg%20filter%3D%22url%28%23soft%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M427%20321c68-10%20104%2029%2092%2074-12%2044-80%2061-137%2035-38-17-65-15-91-5-65%2024-150-2-166-63-18-68%2038-122%20124-117%2064%204%20101%2024%20178%2076z%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M301%20210c23-96%20119-138%20186-91%2062%2043%2045%20126-12%20158-37%2021-77%2010-104-20-24-27-44-39-70-47z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M415%20106c74-62%20108-81%20134-67%2034%2018%2028%2072-4%20105-28%2029-73%2049-86%20100-6%2022-2%2047%2010%2073%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2255%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M204%20256c-45-30-48-87-5-128%2035-34%2090-41%20126-12%2038%2030%2032%2091-9%20126-33%2029-76%2036-112%2014z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%20147c-45-56-78-72-99-56-24%2018-15%2064%2021%2092%2035%2027%2078%2024%2098-4%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2246%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22202%22%20cy%3D%22154%22%20rx%3D%2282%22%20ry%3D%2259%22%20fill%3D%22%238bded0%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22183%22%20cy%3D%22157%22%20rx%3D%2292%22%20ry%3D%2264%22%20fill%3D%22%23a7e9d9%22%20opacity%3D%22.72%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M125%20158c-25%206-50%208-75-5%2013%2043%2045%2061%2091%2052%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M260%20152c31%204%2057-4%2078-25-1%2043-19%2073-70%2081%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22174%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%288%20174%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22237%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%28-8%20237%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22176%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22134%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22214%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%20206c24%2017%2056%2017%2079%200%22%20fill%3D%22none%22%20stroke%3D%22%23427d74%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%20211c-15%2033-3%2064%2032%2069%2034%205%2060-16%2060-49%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22246%22%20r%3D%2222%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M122%2071c-32-39-70-53-101-42%2019%2052%2056%2087%20106%20105%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M286%2073c31-39%2068-54%20100-43-18%2053-55%2088-106%20106%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M116%20343c-55%2024-79%2061-72%20109%2038-4%2074-26%20112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M539%20337c55%2024%2078%2061%2071%20109-39-4-74-26-112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22238%22%20cy%3D%22364%22%20r%3D%2242%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22304%22%20cy%3D%22386%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22374%22%20cy%3D%22374%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22362%22%20r%3D%2234%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22368%22%20cy%3D%22265%22%20r%3D%2212%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22284%22%20r%3D%2211%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22437%22%20cy%3D%22304%22%20r%3D%229%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A" alt="老龍ミニ">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20520%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22body%22%20cx%3D%2240%25%22%20cy%3D%2230%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a9efe3%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.55%22%20stop-color%3D%22%2363c9bc%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232f918b%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22cream%22%20cx%3D%2242%25%22%20cy%3D%2235%25%22%20r%3D%2275%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fffbe6%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.8%22%20stop-color%3D%22%23f3e8bf%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dfcc9e%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3Cfilter%20id%3D%22soft%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%0A%20%20%20%20%20%20%3CfeGaussianBlur%20in%3D%22SourceAlpha%22%20stdDeviation%3D%227%22%20result%3D%22blur%22/%3E%0A%20%20%20%20%20%20%3CfeOffset%20dy%3D%2210%22%20result%3D%22off%22/%3E%0A%20%20%20%20%20%20%3CfeColorMatrix%20in%3D%22off%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.10%200%200%200%200%200.16%200%200%200%200%200.14%200%200%200%20.28%200%22/%3E%0A%20%20%20%20%20%20%3CfeMerge%3E%3CfeMergeNode/%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22/%3E%3C/feMerge%3E%0A%20%20%20%20%3C/filter%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cg%20filter%3D%22url%28%23soft%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M427%20321c68-10%20104%2029%2092%2074-12%2044-80%2061-137%2035-38-17-65-15-91-5-65%2024-150-2-166-63-18-68%2038-122%20124-117%2064%204%20101%2024%20178%2076z%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M301%20210c23-96%20119-138%20186-91%2062%2043%2045%20126-12%20158-37%2021-77%2010-104-20-24-27-44-39-70-47z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M415%20106c74-62%20108-81%20134-67%2034%2018%2028%2072-4%20105-28%2029-73%2049-86%20100-6%2022-2%2047%2010%2073%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2255%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M204%20256c-45-30-48-87-5-128%2035-34%2090-41%20126-12%2038%2030%2032%2091-9%20126-33%2029-76%2036-112%2014z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%20147c-45-56-78-72-99-56-24%2018-15%2064%2021%2092%2035%2027%2078%2024%2098-4%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2246%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22202%22%20cy%3D%22154%22%20rx%3D%2282%22%20ry%3D%2259%22%20fill%3D%22%238bded0%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22183%22%20cy%3D%22157%22%20rx%3D%2292%22%20ry%3D%2264%22%20fill%3D%22%23a7e9d9%22%20opacity%3D%22.72%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M125%20158c-25%206-50%208-75-5%2013%2043%2045%2061%2091%2052%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M260%20152c31%204%2057-4%2078-25-1%2043-19%2073-70%2081%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22174%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%288%20174%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22237%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%28-8%20237%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22176%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22134%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22214%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%20206c24%2017%2056%2017%2079%200%22%20fill%3D%22none%22%20stroke%3D%22%23427d74%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%20211c-15%2033-3%2064%2032%2069%2034%205%2060-16%2060-49%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22246%22%20r%3D%2222%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M122%2071c-32-39-70-53-101-42%2019%2052%2056%2087%20106%20105%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M286%2073c31-39%2068-54%20100-43-18%2053-55%2088-106%20106%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M116%20343c-55%2024-79%2061-72%20109%2038-4%2074-26%20112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M539%20337c55%2024%2078%2061%2071%20109-39-4-74-26-112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22238%22%20cy%3D%22364%22%20r%3D%2242%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22304%22%20cy%3D%22386%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22374%22%20cy%3D%22374%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22362%22%20r%3D%2234%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22368%22%20cy%3D%22265%22%20r%3D%2212%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22284%22%20r%3D%2211%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22437%22%20cy%3D%22304%22%20r%3D%229%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A" alt="老龍ミニ">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20520%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22body%22%20cx%3D%2240%25%22%20cy%3D%2230%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a9efe3%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.55%22%20stop-color%3D%22%2363c9bc%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232f918b%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22cream%22%20cx%3D%2242%25%22%20cy%3D%2235%25%22%20r%3D%2275%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fffbe6%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220.8%22%20stop-color%3D%22%23f3e8bf%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dfcc9e%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3Cfilter%20id%3D%22soft%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22140%25%22%20height%3D%22140%25%22%3E%0A%20%20%20%20%20%20%3CfeGaussianBlur%20in%3D%22SourceAlpha%22%20stdDeviation%3D%227%22%20result%3D%22blur%22/%3E%0A%20%20%20%20%20%20%3CfeOffset%20dy%3D%2210%22%20result%3D%22off%22/%3E%0A%20%20%20%20%20%20%3CfeColorMatrix%20in%3D%22off%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.10%200%200%200%200%200.16%200%200%200%200%200.14%200%200%200%20.28%200%22/%3E%0A%20%20%20%20%20%20%3CfeMerge%3E%3CfeMergeNode/%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22/%3E%3C/feMerge%3E%0A%20%20%20%20%3C/filter%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cg%20filter%3D%22url%28%23soft%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M427%20321c68-10%20104%2029%2092%2074-12%2044-80%2061-137%2035-38-17-65-15-91-5-65%2024-150-2-166-63-18-68%2038-122%20124-117%2064%204%20101%2024%20178%2076z%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M301%20210c23-96%20119-138%20186-91%2062%2043%2045%20126-12%20158-37%2021-77%2010-104-20-24-27-44-39-70-47z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M415%20106c74-62%20108-81%20134-67%2034%2018%2028%2072-4%20105-28%2029-73%2049-86%20100-6%2022-2%2047%2010%2073%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2255%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M204%20256c-45-30-48-87-5-128%2035-34%2090-41%20126-12%2038%2030%2032%2091-9%20126-33%2029-76%2036-112%2014z%22%20fill%3D%22url%28%23body%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%20147c-45-56-78-72-99-56-24%2018-15%2064%2021%2092%2035%2027%2078%2024%2098-4%22%20fill%3D%22none%22%20stroke%3D%22url%28%23body%29%22%20stroke-width%3D%2246%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22202%22%20cy%3D%22154%22%20rx%3D%2282%22%20ry%3D%2259%22%20fill%3D%22%238bded0%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22183%22%20cy%3D%22157%22%20rx%3D%2292%22%20ry%3D%2264%22%20fill%3D%22%23a7e9d9%22%20opacity%3D%22.72%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M125%20158c-25%206-50%208-75-5%2013%2043%2045%2061%2091%2052%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M260%20152c31%204%2057-4%2078-25-1%2043-19%2073-70%2081%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22174%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%288%20174%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22237%22%20cy%3D%22128%22%20rx%3D%2225%22%20ry%3D%2239%22%20fill%3D%22%23f4eaa5%22%20transform%3D%22rotate%28-8%20237%20128%29%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22176%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22140%22%20rx%3D%2210%22%20ry%3D%2220%22%20fill%3D%22%23ff91aa%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22134%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22214%22%20cy%3D%22174%22%20rx%3D%2211%22%20ry%3D%228%22%20fill%3D%22%2325463d%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%20206c24%2017%2056%2017%2079%200%22%20fill%3D%22none%22%20stroke%3D%22%23427d74%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%20211c-15%2033-3%2064%2032%2069%2034%205%2060-16%2060-49%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22246%22%20r%3D%2222%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M122%2071c-32-39-70-53-101-42%2019%2052%2056%2087%20106%20105%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M286%2073c31-39%2068-54%20100-43-18%2053-55%2088-106%20106%22%20fill%3D%22url%28%23cream%29%22%20opacity%3D%22.98%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M116%20343c-55%2024-79%2061-72%20109%2038-4%2074-26%20112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M539%20337c55%2024%2078%2061%2071%20109-39-4-74-26-112-80%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22238%22%20cy%3D%22364%22%20r%3D%2242%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22304%22%20cy%3D%22386%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22374%22%20cy%3D%22374%22%20r%3D%2243%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22425%22%20cy%3D%22362%22%20r%3D%2234%22%20fill%3D%22url%28%23cream%29%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22368%22%20cy%3D%22265%22%20r%3D%2212%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22405%22%20cy%3D%22284%22%20r%3D%2211%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22437%22%20cy%3D%22304%22%20r%3D%229%22%20fill%3D%22%23e7e9a1%22%20opacity%3D%22.9%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A" alt="老龍ミニ">
+          </div>
+        </section>
+        <section>
+          <h2>おすすめ</h2>
+          <p>桃源郷はピンクと青、山水は黒と薄墨、海は青と緑がきれいです。</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <span>iPhone・iPad・Mac のブラウザで動きます。</span>
+      <span>ホーム画面に追加するとアプリっぽく遊べます。</span>
+    </footer>
+  </div>
+
+  <script>
+const canvas = document.getElementById('paintCanvas');
+const fx = document.getElementById('fxCanvas');
+const ctx = canvas.getContext('2d', { willReadFrequently: false });
+const fctx = fx.getContext('2d');
+const stage = document.getElementById('stage');
+const dragon = document.getElementById('dragon');
+const colors = [
+  ['墨','#151515'], ['薄墨','#8d8d86'], ['藍','#1d6698'], ['青緑','#24a7a0'], ['若草','#63b96b'],
+  ['山吹','#e7bd43'], ['橙','#ed9141'], ['桃','#e67c9a'], ['紫','#9158ad'], ['虹','rainbow']
+];
+let state = { color:'#151515', brush:'ink', water:62, bleed:74, density:72, paper:45, auto:true, theme:'tougen' };
+let strokes = [], currentStroke = null, painting = false;
+let particles = [];
+let paperDots = [];
+function rebuildPaperDots(){
+  const w = stage.clientWidth || 900, h = stage.clientHeight || 560;
+  paperDots = Array.from({length:260},()=>({x:Math.random()*w,y:Math.random()*h,s:Math.random()*1.4+.35,a:Math.random()*.18+.03}));
+}
+let dragonDrag = false, dragonMoved = false, dragonPos = {x:50,y:53}, dragOffset = {x:0,y:0};
+
+function resize(){
+  const rect = stage.getBoundingClientRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.5); // Safari/iOSとGPUにやさしく
+  [canvas, fx].forEach(c=>{ c.width = Math.floor(rect.width*dpr); c.height = Math.floor(rect.height*dpr); c.style.width = rect.width+'px'; c.style.height = rect.height+'px'; });
+  ctx.setTransform(dpr,0,0,dpr,0,0); fctx.setTransform(dpr,0,0,dpr,0,0);
+  rebuildPaperDots();
+  redraw();
+}
+window.addEventListener('resize', resize);
+
+function initPalette(){
+  const pal = document.getElementById('palette');
+  colors.forEach(([name, val],i)=>{
+    const b=document.createElement('button'); b.className='swatch'+(i===0?' active':''); b.title=name; b.dataset.color=val;
+    b.style.background = val==='rainbow' ? 'conic-gradient(#f55,#fc3,#5c6,#29d,#95d,#f55)' : val;
+    b.addEventListener('click',()=>{ document.querySelectorAll('.swatch').forEach(x=>x.classList.remove('active')); b.classList.add('active'); state.color=val; });
+    pal.appendChild(b);
+  });
+}
+initPalette();
+
+['water','bleed','density','paper'].forEach(id=>{
+  const el=document.getElementById(id), out=document.getElementById(id+'Out');
+  el.addEventListener('input',()=>{ state[id]=+el.value; out.value=el.value; redraw(); });
+});
+
+document.getElementById('brushes').addEventListener('click', e=>{ const b=e.target.closest('.brush'); if(!b)return; document.querySelectorAll('.brush').forEach(x=>x.classList.remove('active')); b.classList.add('active'); state.brush=b.dataset.brush; });
+document.getElementById('themes').addEventListener('click', e=>{ const b=e.target.closest('.theme'); if(!b)return; document.querySelectorAll('.theme').forEach(x=>x.classList.remove('active')); b.classList.add('active'); state.theme=b.dataset.theme; seedTheme(true); });
+document.getElementById('autoBtn').onclick=()=>{ state.auto=!state.auto; document.getElementById('autoBtn').classList.toggle('active',state.auto); };
+document.getElementById('clearBtn').onclick=()=>{ strokes=[]; particles=[]; seedTheme(false); };
+document.getElementById('washBtn').onclick=()=>wash();
+document.getElementById('undoBtn').onclick=()=>{ strokes.pop(); redraw(); };
+document.getElementById('centerBtn').onclick=()=>setDragon(50,53);
+document.getElementById('saveBtn').onclick=savePNG;
+
+function rand(a,b){ return a+Math.random()*(b-a); }
+function colorFor(){
+  if(state.color !== 'rainbow') return state.color;
+  return `hsl(${Math.floor(rand(0,360))} 72% 56%)`;
+}
+function hexToRgba(c,a){
+  if(c.startsWith('hsl')) return c.replace(')',` / ${a})`).replace('hsl(','hsl(');
+  const n=parseInt(c.slice(1),16), r=n>>16&255,g=n>>8&255,b=n&255; return `rgba(${r},${g},${b},${a})`;
+}
+function point(e){ const r=stage.getBoundingClientRect(); const t=e.touches?e.touches[0]:e; return {x:t.clientX-r.left,y:t.clientY-r.top,p: e.pressure||.7}; }
+
+function start(e){
+  if(e.target.closest('#dragon')) return;
+  e.preventDefault(); painting=true; const p=point(e); currentStroke={brush:state.brush,color:colorFor(),water:state.water,bleed:state.bleed,density:state.density,pts:[p]}; strokes.push(currentStroke); splash(p, currentStroke, 12); redraw();
+}
+function move(e){ if(!painting)return; e.preventDefault(); const p=point(e); const pts=currentStroke.pts; const last=pts[pts.length-1]; const dx=p.x-last.x, dy=p.y-last.y; if(dx*dx+dy*dy<10)return; pts.push(p); splash(p,currentStroke, state.brush==='spark'?4:8); redraw(); }
+function end(){ painting=false; currentStroke=null; }
+stage.addEventListener('pointerdown', start); stage.addEventListener('pointermove', move); window.addEventListener('pointerup', end);
+
+function splash(p, s, n){
+  for(let i=0;i<n;i++) particles.push({x:p.x+rand(-8,8),y:p.y+rand(-8,8),vx:rand(-.6,.6),vy:rand(-.5,.5),r:rand(8,34)*(s.bleed/70),life:rand(80,260),age:0,color:s.color,brush:s.brush});
+}
+function bg(){
+  const w=stage.clientWidth,h=stage.clientHeight;
+  const grd=ctx.createLinearGradient(0,0,w,h);
+  const themes={tougen:['#fbf3e5','#edf7ee','#fbe4eb'],mountain:['#f6f4ea','#e8eee8','#d8e1db'],night:['#171d2d','#293a5a','#ebe5d4'],sea:['#edf7f4','#cfe7e7','#e9f0dc'],rainbow:['#fff2df','#e6f8f4','#f8e2ef']};
+  const t=themes[state.theme]; grd.addColorStop(0,t[0]); grd.addColorStop(.55,t[1]); grd.addColorStop(1,t[2]); ctx.fillStyle=grd; ctx.fillRect(0,0,w,h);
+  ctx.fillStyle='#876';
+  paperDots.forEach(d=>{ctx.globalAlpha=state.paper/100*d.a; ctx.fillRect(d.x,d.y,d.s,d.s)});
+  ctx.globalAlpha=1;
+  drawMountains(w,h);
+}
+function drawMountains(w,h){
+  ctx.save(); ctx.globalAlpha=.22; ctx.fillStyle='#2b3934';
+  for(let layer=0; layer<3; layer++){
+    ctx.beginPath(); ctx.moveTo(0,h*(.58+layer*.1));
+    for(let x=0;x<=w;x+=60){ const y=h*(.5+layer*.09)+Math.sin(x*.009+layer)*45+rand(-18,18); ctx.lineTo(x,y); }
+    ctx.lineTo(w,h);ctx.lineTo(0,h);ctx.closePath(); ctx.filter=`blur(${10+layer*8}px)`; ctx.fill();
+  }
+  ctx.restore(); ctx.filter='none';
+}
+function drawStroke(s){
+  if(s.pts.length<1)return; const alpha=s.density/100; const base=12+s.water/2; const blur=4+s.bleed/9;
+  ctx.save(); ctx.lineCap='round'; ctx.lineJoin='round'; ctx.filter=`blur(${blur}px)`; ctx.globalCompositeOperation='multiply';
+  if(s.brush==='spark'){
+    s.pts.forEach(p=>{ ctx.fillStyle=hexToRgba(s.color,.28); ctx.font=`${18+s.water/3}px serif`; ctx.fillText('✦',p.x+rand(-3,3),p.y+rand(-3,3)); });
+  } else if(s.brush==='petal'){
+    s.pts.forEach((p,i)=>{ if(i%2) return; ctx.fillStyle=hexToRgba(s.color,.22); ctx.beginPath(); ctx.ellipse(p.x,p.y,base*.8,base*.35,rand(0,Math.PI),0,Math.PI*2); ctx.fill(); });
+  } else {
+    ctx.strokeStyle=hexToRgba(s.color, s.brush==='mist'?alpha*.18:alpha*.42); ctx.lineWidth=base*(s.brush==='mist'?1.6:1);
+    ctx.beginPath(); ctx.moveTo(s.pts[0].x,s.pts[0].y); for(let i=1;i<s.pts.length;i++){ const p=s.pts[i], prev=s.pts[i-1]; ctx.quadraticCurveTo(prev.x,prev.y,(p.x+prev.x)/2,(p.y+prev.y)/2); } ctx.stroke();
+    ctx.filter=`blur(${blur/2}px)`; ctx.strokeStyle=hexToRgba(s.color, alpha*.55); ctx.lineWidth=Math.max(1,base*.18); ctx.stroke();
+  }
+  ctx.restore(); ctx.filter='none';
+}
+function redraw(){ bg(); strokes.forEach(drawStroke); }
+function animate(){
+  fctx.clearRect(0,0,stage.clientWidth,stage.clientHeight);
+  fctx.save(); fctx.globalCompositeOperation='multiply';
+  particles.forEach(p=>{ p.age++; p.x+=p.vx*(1+state.water/80); p.y+=p.vy; p.r*=1.002; const a=Math.max(0,(1-p.age/p.life))*.12; fctx.fillStyle=hexToRgba(p.color,a); fctx.filter=`blur(${Math.min(28,p.r/2)}px)`; fctx.beginPath(); fctx.arc(p.x,p.y,p.r,0,Math.PI*2); fctx.fill(); });
+  fctx.restore(); fctx.filter='none'; particles=particles.filter(p=>p.age<p.life);
+  if(state.auto && document.visibilityState !== 'hidden' && Math.random()<.028){ const fake={color: themeAutoColor(),bleed:90,water:70,density:55,brush:Math.random()<.12?'petal':'mist'}; const p={x:rand(40,stage.clientWidth-40),y:rand(40,stage.clientHeight-40)}; splash(p,fake,3); }
+  requestAnimationFrame(animate);
+}
+function themeAutoColor(){ const map={tougen:['#e77b9c','#2579ac','#151515','#24a7a0'],mountain:['#151515','#8d8d86','#2579ac'],night:['#1d6698','#9158ad','#e7bd43'],sea:['#1d6698','#24a7a0','#63b96b'],rainbow:['#e67c9a','#ed9141','#24a7a0','#9158ad']}; const arr=map[state.theme]; return arr[Math.floor(Math.random()*arr.length)]; }
+function seedTheme(clear){ if(clear) strokes=[]; for(let i=0;i<9;i++){ const s={brush:i%4===0?'petal':'mist',color:themeAutoColor(),water:80,bleed:95,density:45,pts:[]}; const y=rand(stage.clientHeight*.25,stage.clientHeight*.78); for(let x=-40;x<stage.clientWidth+40;x+=80){ s.pts.push({x,y:y+Math.sin(x*.01+i)*rand(20,70)}); } strokes.push(s); } redraw(); }
+function wash(){ const id=setInterval(()=>{ strokes.forEach(s=>s.pts.forEach(p=>{p.y+=2;p.x+=Math.sin(p.y*.02)})); particles.forEach(p=>p.y+=2); redraw(); if(Math.random()<.08){clearInterval(id)} },30); }
+function setDragon(x,y){ dragonPos={x,y}; dragon.style.left=x+'%'; dragon.style.top=y+'%'; dragon.classList.add('happy'); setTimeout(()=>dragon.classList.remove('happy'),600); }
+
+dragon.addEventListener('pointerdown',e=>{ e.preventDefault(); dragonDrag=true; dragonMoved=false; const r=stage.getBoundingClientRect(); const d=dragon.getBoundingClientRect(); dragOffset.x=e.clientX-(d.left+d.width/2); dragOffset.y=e.clientY-(d.top+d.height/2); dragon.setPointerCapture(e.pointerId); });
+dragon.addEventListener('pointermove',e=>{ if(!dragonDrag)return; dragonMoved=true; const r=stage.getBoundingClientRect(); setDragon(((e.clientX-r.left-dragOffset.x)/r.width)*100, ((e.clientY-r.top-dragOffset.y)/r.height)*100); });
+dragon.addEventListener('pointerup',()=>{ dragonDrag=false; if(!dragonMoved){ dragon.classList.add('happy'); setTimeout(()=>dragon.classList.remove('happy'),600); } });
+
+
+async function savePNG(){
+  const out=document.createElement('canvas'); out.width=canvas.width; out.height=canvas.height; const o=out.getContext('2d');
+  o.drawImage(canvas,0,0); o.drawImage(fx,0,0);
+  const img=new Image();
+  img.onload=async ()=>{ 
+    const w=out.width,h=out.height; const dw=Math.min(w*.34,360*(window.devicePixelRatio||1)); const dh=dw*img.height/img.width; 
+    o.drawImage(img,w/2-dw/2,h*.53-dh/2,dw,dh); 
+    await exportCanvas(out); 
+  }; 
+  img.onerror=async ()=>{ await exportCanvas(out); };
+  img.src=dragon.src || 'dragon-mascot.svg';
+}
+function canvasToBlob(c){ return new Promise(res=> c.toBlob(res,'image/png',.95)); }
+async function exportCanvas(out){
+  const blob = await canvasToBlob(out);
+  const file = blob ? new File([blob], 'jijiron-suminagashi.png', {type:'image/png'}) : null;
+  try{
+    if(file && navigator.canShare && navigator.canShare({files:[file]})){
+      await navigator.share({files:[file], title:'ジジーロン墨流し桃源郷'}); return;
+    }
+  }catch(e){}
+  const url = blob ? URL.createObjectURL(blob) : out.toDataURL('image/png');
+  const a=document.createElement('a'); a.download='jijiron-suminagashi.png'; a.href=url; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>{ if(blob) URL.revokeObjectURL(url); }, 15000);
+  const msg=document.getElementById('saveMsg'); if(msg){ msg.textContent='保存できない時は、開いた画像を長押しで保存してね'; msg.classList.add('show'); setTimeout(()=>msg.classList.remove('show'),2600); }
+}
+
+
+resize(); setDragon(50,53); seedTheme(false); animate();
+if(location.protocol !== 'file:' && 'serviceWorker' in navigator){ window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{})); }
+
+</script>
+</body>
+</html>

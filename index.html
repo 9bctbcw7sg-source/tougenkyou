@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7efe0" />
+  <title>ジジーロン墨流し桃源郷</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="hero">
+      <div class="heroText">
+        <p class="kicker">ゆるふわ老龍とつくる、水墨のせかい</p>
+        <h1>ジジーロン<br><span>墨流し桃源郷</span></h1>
+        <p class="lead">墨が、水になる。色が、いきる。<br>指でなぞるだけで、桃源郷がふわっと広がります。</p>
+      </div>
+      <div class="stamp">桃<br>源<br>郷</div>
+    </header>
+
+    <main class="workspace">
+      <aside class="panel leftPanel" aria-label="ブラシと色の設定">
+        <section>
+          <h2>ブラシ</h2>
+          <div class="brushRow" id="brushes">
+            <button class="brush active" data-brush="ink" title="墨"><span class="drop"></span></button>
+            <button class="brush" data-brush="mist" title="薄墨"><span class="mist"></span></button>
+            <button class="brush" data-brush="spark" title="星"><span class="spark"></span></button>
+            <button class="brush" data-brush="petal" title="花びら"><span class="petal"></span></button>
+          </div>
+        </section>
+
+        <section>
+          <h2>カラー</h2>
+          <div class="palette" id="palette"></div>
+        </section>
+
+        <section class="sliders">
+          <label>水の量 <output id="waterOut">62</output><input id="water" type="range" min="0" max="100" value="62"></label>
+          <label>にじみ <output id="bleedOut">74</output><input id="bleed" type="range" min="0" max="100" value="74"></label>
+          <label>墨の濃さ <output id="densityOut">72</output><input id="density" type="range" min="5" max="100" value="72"></label>
+          <label>紙の質感 <output id="paperOut">45</output><input id="paper" type="range" min="0" max="100" value="45"></label>
+        </section>
+
+        <section>
+          <h2>世界</h2>
+          <div class="themeGrid" id="themes">
+            <button class="theme active" data-theme="tougen">桃源郷</button>
+            <button class="theme" data-theme="mountain">山水</button>
+            <button class="theme" data-theme="night">夜空</button>
+            <button class="theme" data-theme="sea">海</button>
+            <button class="theme" data-theme="rainbow">虹色</button>
+          </div>
+        </section>
+
+        <section class="actions">
+          <button id="undoBtn">元にもどす</button>
+          <button id="clearBtn">水面を払う</button>
+        </section>
+      </aside>
+
+      <section class="canvasShell">
+        <div class="canvasToolbar">
+          <button id="autoBtn" class="pill active">自動演出</button>
+          <button id="washBtn" class="pill">洗い流す</button>
+          <button id="centerBtn" class="pill">老龍を中央へ</button>
+          <button id="saveBtn" class="save">PNG保存</button>
+        </div>
+        <div class="stage" id="stage">
+          <canvas id="paintCanvas"></canvas>
+          <canvas id="fxCanvas"></canvas>
+          <div id="dragon" class="dragon" role="img" aria-label="ゆるふわ老龍ジジーロン風マスコット">
+            <img src="dragon-mascot.svg" alt="ゆるふわ老龍マスコット" draggable="false">
+          </div>
+          <div class="verticalTitle">水<br>墨<br>流<br>光</div>
+          <div class="hint">指やマウスで水面をなぞってね</div>
+          <div id="saveMsg" class="saveMsg"></div>
+        </div>
+      </section>
+
+      <aside class="panel rightPanel">
+        <section>
+          <h2>あそびかた</h2>
+          <p>色を選んで水面をドラッグ。墨や色が紙の上でにじみながら広がります。</p>
+        </section>
+        <section>
+          <h2>老龍</h2>
+          <p>真ん中の老龍はドラッグで移動できます。タップすると、ぽよんと喜びます。</p>
+          <div class="dragonMini">
+            <img src="dragon-mascot.svg" alt="老龍ミニ">
+            <img src="dragon-mascot.svg" alt="老龍ミニ">
+            <img src="dragon-mascot.svg" alt="老龍ミニ">
+          </div>
+        </section>
+        <section>
+          <h2>おすすめ</h2>
+          <p>桃源郷はピンクと青、山水は黒と薄墨、海は青と緑がきれいです。</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <span>iPhone・iPad・Mac のブラウザで動きます。</span>
+      <span>ホーム画面に追加するとアプリっぽく遊べます。</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

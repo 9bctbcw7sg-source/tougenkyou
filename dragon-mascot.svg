@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+  <defs>
+    <radialGradient id="body" cx="40%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#a9efe3"/>
+      <stop offset="0.55" stop-color="#63c9bc"/>
+      <stop offset="1" stop-color="#2f918b"/>
+    </radialGradient>
+    <radialGradient id="cream" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#fffbe6"/>
+      <stop offset="0.8" stop-color="#f3e8bf"/>
+      <stop offset="1" stop-color="#dfcc9e"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/>
+      <feOffset dy="10" result="off"/>
+      <feColorMatrix in="off" type="matrix" values="0 0 0 0 0.10 0 0 0 0 0.16 0 0 0 0 0.14 0 0 0 .28 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#soft)">
+    <path d="M427 321c68-10 104 29 92 74-12 44-80 61-137 35-38-17-65-15-91-5-65 24-150-2-166-63-18-68 38-122 124-117 64 4 101 24 178 76z" fill="url(#cream)"/>
+    <path d="M301 210c23-96 119-138 186-91 62 43 45 126-12 158-37 21-77 10-104-20-24-27-44-39-70-47z" fill="url(#body)"/>
+    <path d="M415 106c74-62 108-81 134-67 34 18 28 72-4 105-28 29-73 49-86 100-6 22-2 47 10 73" fill="none" stroke="url(#body)" stroke-width="55" stroke-linecap="round"/>
+    <path d="M204 256c-45-30-48-87-5-128 35-34 90-41 126-12 38 30 32 91-9 126-33 29-76 36-112 14z" fill="url(#body)"/>
+    <path d="M155 147c-45-56-78-72-99-56-24 18-15 64 21 92 35 27 78 24 98-4" fill="none" stroke="url(#body)" stroke-width="46" stroke-linecap="round"/>
+    <ellipse cx="202" cy="154" rx="82" ry="59" fill="#8bded0"/>
+    <ellipse cx="183" cy="157" rx="92" ry="64" fill="#a7e9d9" opacity=".72"/>
+    <path d="M125 158c-25 6-50 8-75-5 13 43 45 61 91 52" fill="url(#cream)"/>
+    <path d="M260 152c31 4 57-4 78-25-1 43-19 73-70 81" fill="url(#cream)"/>
+    <ellipse cx="174" cy="128" rx="25" ry="39" fill="#f4eaa5" transform="rotate(8 174 128)"/>
+    <ellipse cx="237" cy="128" rx="25" ry="39" fill="#f4eaa5" transform="rotate(-8 237 128)"/>
+    <ellipse cx="176" cy="140" rx="10" ry="20" fill="#ff91aa"/>
+    <ellipse cx="236" cy="140" rx="10" ry="20" fill="#ff91aa"/>
+    <ellipse cx="134" cy="174" rx="11" ry="8" fill="#25463d"/>
+    <ellipse cx="214" cy="174" rx="11" ry="8" fill="#25463d"/>
+    <path d="M150 206c24 17 56 17 79 0" fill="none" stroke="#427d74" stroke-width="9" stroke-linecap="round"/>
+    <path d="M145 211c-15 33-3 64 32 69 34 5 60-16 60-49" fill="url(#cream)"/>
+    <circle cx="190" cy="246" r="22" fill="url(#cream)"/>
+    <path d="M122 71c-32-39-70-53-101-42 19 52 56 87 106 105" fill="url(#cream)" opacity=".98"/>
+    <path d="M286 73c31-39 68-54 100-43-18 53-55 88-106 106" fill="url(#cream)" opacity=".98"/>
+    <path d="M116 343c-55 24-79 61-72 109 38-4 74-26 112-80" fill="url(#cream)"/>
+    <path d="M539 337c55 24 78 61 71 109-39-4-74-26-112-80" fill="url(#cream)"/>
+    <circle cx="238" cy="364" r="42" fill="url(#cream)"/>
+    <circle cx="304" cy="386" r="43" fill="url(#cream)"/>
+    <circle cx="374" cy="374" r="43" fill="url(#cream)"/>
+    <circle cx="425" cy="362" r="34" fill="url(#cream)"/>
+    <circle cx="368" cy="265" r="12" fill="#e7e9a1" opacity=".9"/>
+    <circle cx="405" cy="284" r="11" fill="#e7e9a1" opacity=".9"/>
+    <circle cx="437" cy="304" r="9" fill="#e7e9a1" opacity=".9"/>
+  </g>
+</svg>
